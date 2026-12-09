@@ -35,5 +35,5 @@ GitHub: https://github.com/KishorMusande28
 ## Project
 CodeAlpha Java Programming Internship – Task 1
 
-5. ## Project Demo Video
+ ## Project Demo Video
 [Watch Student Grade Tracker Demo](Video%20Project.mp4)
