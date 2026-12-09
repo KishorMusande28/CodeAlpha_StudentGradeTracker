@@ -25,8 +25,7 @@ A Java console-based application to manage student records and calculate academi
 2. Open the project in Eclipse IDE.
 3. Run `Main.java`.
 4. Follow the console menu.
-5. ## Project Demo Video
-[Watch Student Grade Tracker Demo](Video%20Project.mp4)
+
 
 ## Author
 **Kishor Musande**
@@ -35,3 +34,6 @@ GitHub: https://github.com/KishorMusande28
 
 ## Project
 CodeAlpha Java Programming Internship – Task 1
+
+5. ## Project Demo Video
+[Watch Student Grade Tracker Demo](Video%20Project.mp4)
